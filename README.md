@@ -11,7 +11,7 @@ This project focuses on analyzing product-level data from a retail dataset using
 
 ## 📂 Dataset
 
-* **Source:** Zepto product dataset *(assumed/collected dataset)*
+* **Source:** Zepto product dataset *(collected dataset)*
 * **Database:** PostgreSQL
 * **Description:**
   The dataset contains product-level information such as:
